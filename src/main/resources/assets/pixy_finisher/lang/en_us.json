@@ -1,0 +1,20 @@
+{
+  "key.pixy_finisher.target": "Target Player / Cycle Target",
+  "key.pixy_finisher.finisher": "Execute Finisher",
+  "message.pixy_finisher.no_target": "No target selected - press %s to target a player",
+  "message.pixy_finisher.target_set": "Target locked: %s",
+  "message.pixy_finisher.target_cleared": "Target cleared",
+  "message.pixy_finisher.none_nearby": "No valid players nearby",
+  "message.pixy_finisher.no_server": "This server does not have Pixy Deadly Finisher installed",
+  "message.pixy_finisher.busy": "A finisher is already in progress",
+  "message.pixy_finisher.cooldown": "Finisher on cooldown: %s s",
+  "message.pixy_finisher.invalid_target": "That is not a valid target",
+  "message.pixy_finisher.too_far": "Target is too far away",
+  "message.pixy_finisher.no_line_of_sight": "You cannot see your target",
+  "message.pixy_finisher.pvp_disabled": "PvP is disabled on this server",
+  "message.pixy_finisher.bad_state": "You and your target must both be standing on solid ground",
+  "message.pixy_finisher.aborted": "The finisher was interrupted",
+  "hud.pixy_finisher.target": "TARGET: %s  [%s m]",
+  "hud.pixy_finisher.hint": "Press [%s] to execute the finisher",
+  "key.category.pixy_finisher.main": "Pixy Deadly Finisher"
+}
